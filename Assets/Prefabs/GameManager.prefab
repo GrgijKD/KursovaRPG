@@ -1,0 +1,206 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &23841318613229131
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8956737991821848373}
+  - component: {fileID: -4477259530883971371}
+  - component: {fileID: -8450690120357429310}
+  - component: {fileID: -1687300254826139769}
+  - component: {fileID: -751933122657310470}
+  - component: {fileID: -4446521731199491103}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8956737991821848373
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23841318613229131}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-4477259530883971371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23841318613229131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab72a9f88ff13b5439ee6f3ccb2b9463, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  InputActions: {fileID: 0}
+  player: {fileID: -1081810625452245420, guid: b606f93a28b90514eb8cb9ff0cfe7dad, type: 3}
+  maze: {fileID: 0}
+  pathfinding: {fileID: 0}
+  tutorialManager: {fileID: 0}
+--- !u!114 &-8450690120357429310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23841318613229131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5a867ae0649da442aaef4253d3d4330, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Maze
+  roomPrefab: {fileID: 7577223325266125723, guid: 02ae423cce1cb434abbc62c1b2c83b9d, type: 3}
+  playerPrefab: {fileID: 670242339158885143, guid: b606f93a28b90514eb8cb9ff0cfe7dad, type: 3}
+  exitPrefab: {fileID: 1936547495212840634, guid: fc56c8056c589394188e24263d4c5d1d, type: 3}
+  enemyPrefabs:
+  - {fileID: 115961843975354736, guid: 9eaaa731c16f4e84a87bc7fd98385620, type: 3}
+  - {fileID: 6437954413428626437, guid: 5084296440ebb5b4c8a0a20e0e89c684, type: 3}
+  itemPrefabs:
+  - {fileID: 5757614859652273923, guid: 90eaff27a9633a34f9160e350009c43a, type: 3}
+  - {fileID: 7205589044637264815, guid: 8a5399780cbb1de41892b38ff0eea037, type: 3}
+  spawnChance: 0.2
+  generating: 0
+  initialObjects: []
+--- !u!114 &-1687300254826139769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23841318613229131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a16f1d6c219e56e44b894ad775442228, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Pathfinding
+--- !u!114 &-751933122657310470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23841318613229131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86a0c719e7fb110458dea2a8e28a0375, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Score
+  currentScore: 0
+  maxLevelScore: 0
+--- !u!114 &-4446521731199491103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 23841318613229131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2eb5933422f8f2543a758d9441c831de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialManager
+  stages:
+  - instructionPages:
+    - Welcome to the tutorial!\nNow try typing moveTo(exit) and watch as the character
+      picks up the sword along the way.
+    - Here moveTo() acts as a FUNCTION, and exit acts as its ARGUMENT. The function
+      performs some action (in this case, moves the character), and the argument
+      specifies certain initial conditions (here, the destination point).
+    - Now try typing\nmoveTo(nearestItem)\nmoveTo(exit)\n(Don't be afraid to press
+      Enter)\nWhen you run the new code, the scene will reset. As you may have noticed,
+      the character stopped for a bit at the item position. First, he approached
+      the sword and only then headed toward the exit.
+    width: 8
+    height: 3
+    playerPos: {x: 0, y: 1}
+    exitPos: {x: 7, y: 1}
+    objects:
+    - pos: {x: 4, y: 1}
+      prefab: {fileID: 5757614859652273923, guid: 90eaff27a9633a34f9160e350009c43a, type: 3}
+  - instructionPages:
+    - Welcome to the second tutorial!\nNow try typing moveTo(exit) and watch as the
+      character's movement is blocked by the enemy. The character is waiting for
+      some battle commands to be entered.
+    - In this case, the commands use the if-else pattern. For example try typing\nif
+      (enemy == "Goblin") {\nattack()\n} (Again, don't be afraid of Enters)\nHere
+      we have if ( condition ) { action }. Condition here says "if our enemy is a
+      goblin, then" and action is character's regular attack.
+    - As you may have noticed, the goblin starts attacking stronger when it loses
+      half of its health. You can deal with it faster by writing a more complex command.
+    - 'For example\nif (enemy.hp <= player.strongDamage) {\nstrongAttack()\n} (A
+      strong attack deals 2x of the character''s damage)\nThis says: if the enemy''s
+      health is less than (or equal to) the character''s strong damage, then use
+      a strong attack.'
+    width: 8
+    height: 3
+    playerPos: {x: 0, y: 1}
+    exitPos: {x: 7, y: 1}
+    objects:
+    - pos: {x: 4, y: 1}
+      prefab: {fileID: 6437954413428626437, guid: 5084296440ebb5b4c8a0a20e0e89c684, type: 3}
+  - instructionPages:
+    - Welcome to the third tutorial!\nWe have a new enemy here - an orc. Their special
+      feature is that they attack strongly every two turns.\nAlso you can see here
+      two items - a shield and a sword, that provide +2 armor and +1 damage respectively.
+      You might want to take them.
+    - For dealing with orcs you can try command like this:\nif (enemy == "Orc" &&
+      turn % 2 == 0) {\nblock()\n} Here && means AND, and is needed to combine two
+      conditions.
+    - But what about goblins? You can use two or more if-rules with the help of ELSE.
+      It can look like this:\nif (enemy == "Orc" && turn % 2 == 0) {\nblock()\n}\nelse
+      if (player.stamina >= 50%) {\nstrongAttack()\n}
+    - 'In this example, turn % 2 == 0 (notice the double = for equality) means the
+      number of turns is divisible by 2. And as for &&-AND, there iss another construction
+      that means OR, and it''s written like this: ||. It can look like this: player.stamina
+      >= 50% || enemy.hp <= player.strongdamage (here the character will also attack
+      strongly when he has more than half of his stamina)'
+    - Let's combine all, that you learned, and also add one more else for a situation,
+      where stamina is less than half:\nif (enemy == "Orc" && turn % 2 == 0) {\nblock()
+      }\nelse if (player.stamina >= 50% || enemy.hp <= player.strongdamage) {\nstrongAttack()
+      }\nelse { attack() }
+    - You can use such writings for conditions:\nplayer.hp and player.maxHp\nplayer.armor
+      and player.maxArmor\nplayer.stamina and player.maxStamina\nplayer.damage and
+      player.strongDamage\nenemy.hp and enemy.damage\n== for equal, != for not equal,
+      >= and <=\nAnd this is it for the tutorial, have fun!
+    width: 8
+    height: 3
+    playerPos: {x: 0, y: 1}
+    exitPos: {x: 7, y: 1}
+    objects:
+    - pos: {x: 4, y: 0}
+      prefab: {fileID: 6437954413428626437, guid: 5084296440ebb5b4c8a0a20e0e89c684, type: 3}
+    - pos: {x: 4, y: 1}
+      prefab: {fileID: 6437954413428626437, guid: 5084296440ebb5b4c8a0a20e0e89c684, type: 3}
+    - pos: {x: 4, y: 2}
+      prefab: {fileID: 6437954413428626437, guid: 5084296440ebb5b4c8a0a20e0e89c684, type: 3}
+    - pos: {x: 5, y: 0}
+      prefab: {fileID: 115961843975354736, guid: 9eaaa731c16f4e84a87bc7fd98385620, type: 3}
+    - pos: {x: 5, y: 1}
+      prefab: {fileID: 115961843975354736, guid: 9eaaa731c16f4e84a87bc7fd98385620, type: 3}
+    - pos: {x: 5, y: 2}
+      prefab: {fileID: 115961843975354736, guid: 9eaaa731c16f4e84a87bc7fd98385620, type: 3}
+    - pos: {x: 0, y: 0}
+      prefab: {fileID: 5757614859652273923, guid: 90eaff27a9633a34f9160e350009c43a, type: 3}
+    - pos: {x: 0, y: 2}
+      prefab: {fileID: 7205589044637264815, guid: 8a5399780cbb1de41892b38ff0eea037, type: 3}
+  tutorialOverlayPrefab: {fileID: 0}
+  tutorialOverlayInstance: {fileID: 0}
+  instructionTMP: {fileID: 0}
+  leftButton: {fileID: 0}
+  rightButton: {fileID: 0}
